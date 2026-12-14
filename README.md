@@ -4,7 +4,7 @@
 
 I build AI agent systems that do real work for businesses: answer the phone, qualify the lead, book the job, follow up, and keep every agent on the same page.
 
-**Hire me:** [Contra](CONTRA_PROFILE_URL) · [Free operations audit](https://www.madezmedia.com/audit) · [hello@madezmedia.com](mailto:hello@madezmedia.com)
+**Hire me:** [Contra](https://contra.com/mad_ez_media_q1ptnwrd) · [Free operations audit](https://www.madezmedia.com/audit) · [hello@madezmedia.com](mailto:hello@madezmedia.com)
 
 ---
 
