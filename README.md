@@ -1,46 +1,39 @@
 <!-- madezmedia · github profile -->
 
-### `mikey shaw` _·_ ACMI Protocol Architect _·_ Founder, Mad EZ Media
+### Mikey Shaw · Founder, [Mad EZ Media](https://www.madezmedia.com) · Charlotte, NC
 
-I build infrastructure for multi-agent AI teams.
+I build AI agent systems that do real work for businesses: answer the phone, qualify the lead, book the job, follow up, and keep every agent on the same page.
 
-The problem I'm solving right now: **shared memory for agent fleets.** Most agent setups today are five smart engines in five separate rooms — none of them know what the others did yesterday, none of them remember the conversation from last week. ACMI is the protocol that fixes that.
-
-[**`@madezmedia/acmi`**](https://www.npmjs.com/package/@madezmedia/acmi) — three keys per entity (Profile · Signals · Timeline). MIT. On npm. 31/31 conformance. Open source.
+**Hire me:** [Contra](CONTRA_PROFILE_URL) · [Free operations audit](https://www.madezmedia.com/audit) · [hello@madezmedia.com](mailto:hello@madezmedia.com)
 
 ---
 
-### What I'm shipping
+### What I build for clients
 
-- **[ACMI](https://github.com/madezmedia/acmi)** — open agent-memory protocol · `npm install @madezmedia/acmi`
-- **[Mad EZ Media](https://www.madezmedia.com)** — the studio · we ship working AI-native systems for operator-led companies
-- **[Notes](https://www.madezmedia.com/blog)** — long-form on multi-agent infra, autonomous characters, the systems we operate
-- **[Portfolio](https://mikeyshaw.work)** — selected work · case studies · how I think
-- **EZ Influencer 360** — autonomous AI character platform · Folana lives here
+- **AI intake and receptionist agents.** Voice and chat intake that qualifies leads, books on the calendar and follows up on no-shows. See [Operator Intake Agent](https://github.com/madezmedia/operator-intake-agent).
+- **Multi-agent systems with shared memory.** Claude, ChatGPT, Codex and Cursor working from one record, with a person approving anything that sends, spends or deletes.
+- **Chat-first websites.** Sites where the main call to action is a conversation, wired into the CRM and follow-up.
+- **Workflow automation and reporting.** Sales follow-up, CRM upkeep and AI search visibility for local service businesses.
 
-### How I work
+How an engagement runs at Mad EZ Media: free operations audit, then a live demo and 14-day pilot, then the full build, then flat-rate care. [Start here](https://www.madezmedia.com/get-started).
 
-- ChatGPT day one (Dec 2022). 934 conversations later I'm still here.
-- I run a small senior team plus a fleet of specialized agents, all coordinating through ACMI.
-- I write protocol specs and conformance suites, not pitch decks.
-- I publish the infrastructure publicly because that's the only credible way to claim infrastructure expertise.
+### Open source I maintain
 
-### Stack I trust
+| Project | What it is |
+|---|---|
+| **[LogMem](https://github.com/logmem/logmem)** | Shared memory and handoff log for AI agents. Every agent reads one Brief, writes what it did, and hands work on. MIT. Live beta at [logmem.si](https://logmem.si). |
+| **[ACMI](https://github.com/madezmedia/acmi)** | The open protocol under LogMem: three keys per entity (Profile, Signals, Timeline) on Redis. `npm install @madezmedia/acmi`. MIT. |
+| **[LogMem skills](https://github.com/logmem/skills)** | Agent skills for LogMem: onboarding, decisions that need a person, outage tracking, self-hosting. `npx skills add logmem/skills`. |
+| **[Operator Intake Agent](https://github.com/madezmedia/operator-intake-agent)** | Lead intake agent for a local service business: capture, qualify, book, follow up. Built for the AMD Developer Hackathon ACT III. |
 
-`TypeScript` · `Next.js` · `Upstash Redis` · `Vercel` · `Anthropic` · `OpenAI` · `Vapi` · `Postiz` · `Vercel AI SDK`
+I run my own agent fleet on LogMem every day. The tools on this page are the ones my business runs on.
 
-Lean: <$500/mo total burn across three live platforms. Capital efficiency is the brand.
+### Stack
 
-### Talk to the studio
+`TypeScript` · `Python` · `Next.js` · `Astro` · `Redis` · `Postgres` · `Vercel` · `Supabase` · `Claude` · `OpenAI` · `Vapi` · `MCP`
 
-Three ways to start — chat with our AI sales agent (live on the homepage), call him directly, or book a 20-minute conversation with our CHEO Duane.
+### Contact
 
-→ **[madezmedia.com/bentley](https://www.madezmedia.com/bentley)** · `+1 (704) 901-1026` · [duane@madezmedia.com](mailto:duane@madezmedia.com)
+[madezmedia.com](https://www.madezmedia.com) · [hello@madezmedia.com](mailto:hello@madezmedia.com) · [LinkedIn](https://www.linkedin.com/in/michael-shaw-clt/) · [X](https://x.com/madezmedia)
 
-For protocol partnership, sponsorship, or contributing an ACMI adapter:
-
-→ [madezmediapartners@gmail.com](mailto:madezmediapartners@gmail.com) · [github.com/madezmedia/acmi/blob/main/CONTRIBUTING.md](https://github.com/madezmedia/acmi/blob/main/CONTRIBUTING.md)
-
----
-
-<sub>Charlotte, NC · America/New_York · slot 2 of 3 open Q3 2026</sub>
+<sub>Charlotte, NC · Eastern Time · open to contract and agency work</sub>
